@@ -12,7 +12,7 @@ Exemplo: Em uma instalação convencional de uma distro como o ubuntu, o PID 1 n
 
 Como os containers normalmente utilizam isolamento de processos por meio de PID namespaces, um container pode possuir a própria visão de PID's.
 
-![Exemplo de diferentes PID's 1 em vários containers e comparados ao host](../../../../assets/docker/pid-examples.png)
+![Exemplo de diferentes PID's 1 em vários containers e comparados ao host](../../../assets/docker/pid-examples.png)
 
 O número é relativo ao namespace, portanto um processo java em um container pode ser o PID 1, mas na visão do host pode ser o PID 1234. São o mesmo processo, mas identificados de forma diferente.
 

@@ -38,5 +38,5 @@ ENTRYPOINT ["java", "-jar", "/app/app.jar"]
 
 ## Comparação de tamanho da imagem gerada entre os dois tipos
 
-![](../../../../assets/docker/comparacao-multi-e-single-stage.png
+![](../../../assets/docker/comparacao-multi-e-single-stage.png
 )

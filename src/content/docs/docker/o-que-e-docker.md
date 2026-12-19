@@ -11,7 +11,7 @@ Para mim, Docker resolve principalmente o problema do “na minha máquina funci
 
 # Fluxo do docker
 
-![fluxo do docker](../../../../assets/docker/fluxo-docker.png)
+![fluxo do docker](../../../assets/docker/fluxo-docker.png)
 
 ## Por onde continuar?
 

@@ -28,6 +28,6 @@ Em casos assim, o docker fornece a própria visão do sistema de arquivos, mas n
 
 Além disso, cada container normalmente possui a própria camada para gravar informações, sobre as camadas imutáveis da imagem:
 
-![](../../../../assets/docker/camada-gravavel.png)
+![](../../../assets/docker/camada-gravavel.png)
 
 Porém, esse isolamento não é absoluto, pois podemos utilizar dos volumes e outros tipos de montagens para compartilhar arquivos

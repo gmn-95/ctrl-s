@@ -24,8 +24,8 @@ export default defineConfig({
 			favicon: '/logo-icon.png',
 			sidebar: [
 				{
-					label: 'DevOps',
-					items: [{ autogenerate: { directory: 'devops' } }],
+					label: 'Docker',
+					items: [{ autogenerate: { directory: 'docker' } }],
 				},
 				{
 					label: 'Linux',
@@ -36,9 +36,14 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'infraestrutura' } }],
 				},
 				{
+					label: 'Redes',
+					items: [{ autogenerate: { directory: 'redes' } }],
+				},
+				{
 					label: 'Referências',
 					items: [{ autogenerate: { directory: 'referencias' } }],
 				},
+				
 			],
 		}),
 	],
